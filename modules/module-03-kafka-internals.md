@@ -637,6 +637,8 @@ Each partition is independent:
 └─────────────────────────────────────────────────────┘
 ```
 
+> 📘 **Want to go deeper?** See [Appendix A: ZooKeeper Deep Dive](appendix-a-zookeeper-deep-dive.md) for a comprehensive ~2-hour exploration of ZooKeeper internals — znodes, sessions, watches, ZAB consensus, CLI debugging, failure scenarios, and the full KRaft migration story.
+
 ---
 
 ## 3.6 System Design Thinking 🧠

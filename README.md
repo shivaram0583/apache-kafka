@@ -35,8 +35,9 @@ By the end of this course, you will:
 | 8 | Real-World Patterns | ~3 hrs | [Module 08](modules/module-08-real-world-patterns.md) |
 | 9 | Testing & Debugging | ~2.5 hrs | [Module 09](modules/module-09-testing-debugging.md) |
 | 10 | Capstone Project | ~3 hrs | [Module 10](modules/module-10-capstone-project.md) |
+| A | **Appendix:** ZooKeeper Deep Dive | ~2 hrs | [Appendix A](modules/appendix-a-zookeeper-deep-dive.md) |
 
-**Total: ~30 hours**
+**Total: ~30 hours + appendices**
 
 ---
 
@@ -66,7 +67,8 @@ apache-kafka/
 │   ├── module-07-reliability-scalability.md
 │   ├── module-08-real-world-patterns.md
 │   ├── module-09-testing-debugging.md
-│   └── module-10-capstone-project.md
+│   ├── module-10-capstone-project.md
+│   └── appendix-a-zookeeper-deep-dive.md
 ├── exercises/                         # Hands-on exercises per module
 ├── projects/                          # Mini projects & capstone
 │   ├── kafka-java-core/
